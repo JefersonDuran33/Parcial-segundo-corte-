@@ -30,8 +30,8 @@ def comprar boletas(peliculas):
 def main():
     # Lista de tuplas (nombre, precio)
     peliculas = [
-        ("Avengers", 12000),
-        ("Batman", 10000),
+        ("Fracmentado", 12000),
+        ("El perfume", 10000),
         ("Spiderman", 11000),
         ("Deadpool", 15000),
         ("Avatar", 13000)
