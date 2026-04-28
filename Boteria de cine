@@ -1,0 +1,8 @@
+def mostrar_peliculas(peliculas):
+    print("\nPelículas disponibles:")
+    for i, peli in enumerate(peliculas, 1):
+        print(f"{i}. {peli[0]} - ${peli[1]}")
+def selecionar pelicula(peliculas):
+  wile true:
+    try:
+        opcion = int(input(
