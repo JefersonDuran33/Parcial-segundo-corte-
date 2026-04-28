@@ -2,7 +2,58 @@ def mostrar_peliculas(peliculas):
     print("\nPelículas disponibles:")
     for i, peli in enumerate(peliculas, 1):
         print(f"{i}. {peli[0]} - ${peli[1]}")
+
 def selecionar pelicula(peliculas):
-  wile true:
+  while True:
     try:
-        opcion = int(input(
+        opcion = int(input("Seleccione una pelicula: "))
+        if 1 <= opcion <= len(pelicula):
+            return peliculas[opcion - 1]
+        else:
+            print("Opción inválida.")
+    except ValueError:
+        print("Ingrese un numero valido.")
+
+def comprar boletas(peliculas):
+    while True:
+        try:
+            cantidad = int(input("Cantidad de boletas: "))
+            if cantidad > 0:
+                total = cantidad * pelicula[1]
+                return cantidad, total
+            else:
+                print("Cantidad inválida.")
+        except ValueError:
+            print("Ingrese un número válido.")
+
+
+def main():
+    # Lista de tuplas (nombre, precio)
+    peliculas = [
+        ("Avengers", 12000),
+        ("Batman", 10000),
+        ("Spiderman", 11000),
+        ("Deadpool", 15000),
+        ("Avatar", 13000)
+    ]
+
+    # Diccionario para guardar compra
+    compra = {}
+
+    mostrar_peliculas(peliculas)
+
+    pelicula = seleccionar_pelicula(peliculas)
+    cantidad, total = comprar_boletas(pelicula)
+
+    compra["pelicula"] = pelicula[0]
+    compra["cantidad"] = cantidad
+    compra["total"] = total
+
+    print("\nResumen de compra:")
+    for clave, valor in compra.items():
+        print(f"{clave}: {valor}")
+
+
+if _name_ == "_main_":
+    main()
+ 
